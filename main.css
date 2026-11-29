@@ -86,3 +86,77 @@ nav a:hover {
     font-size: 20px;
     text-align: center;
 }
+/* Employee login box */
+.login-box {
+    max-width: 550px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #401640;
+    border: 1px solid #ac00b2;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+}
+
+/* Login headings */
+.login-box h1 {
+    font-size: 48px;
+    color: #ff9f79;
+}
+
+.login-box h2 {
+    font-size: 30px;
+}
+
+/* Login instructions */
+.login-box p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Employee ID and password labels */
+.login-box label {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Login input boxes */
+.login-box input {
+    width: 90%;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 1px solid #ffa882;
+}
+
+/* Login button */
+.login-box button {
+    width: 90%;
+    padding: 15px;
+    font-size: 20px;
+    background-color: #e9966a;
+    color: #5c085c;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+.login-box button:hover {
+    background-color: #f98dec;
+}
+
+.logout-button{
+    display: inline-block;
+    background-color: #A67CCB;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.logout-button:hover {
+    background-color: #E6A4D5;
+}

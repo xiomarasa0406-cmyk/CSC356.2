@@ -15,6 +15,7 @@
     <a href="mar.php">Home</a>
     <a href="application.php">Pilot Application</a>
     <a href="mar_countdown.php">Mars Countdown</a>
+    <a href="login.php">Employee Login</a>
 </nav>
 
     <h1>Welcome to the La Luz </h1>
